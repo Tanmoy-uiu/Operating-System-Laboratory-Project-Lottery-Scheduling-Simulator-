@@ -112,4 +112,4 @@ The output may slightly differ between **Windows** and **Linux** due to differen
 ## 📜 License
 
 This project is for **educational purposes only**.  
-Plagiarism of any kind will result in zero marks for all involved parties.
+
